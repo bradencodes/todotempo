@@ -1,35 +1,58 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+const activities = [
+  {
+    name: "Guitar",
+    targetTime: {
+      hours: 10,
+      minutes: 0,
+      seconds: 0,
+    },
+    repeat: 0b0000000,
+    earnsBreakTime: 1,
+  },
+  {
+    name: "Read",
+    targetTime: {
+      hours: 0,
+      minutes: 45,
+      seconds: 0,
+    },
+    repeat: 0b1111111,
+    earnsBreakTime: 1,
+  },
+  {
+    name: "Sleep",
+    targetTime: {
+      hours: 8,
+      minutes: 0,
+      seconds: 0,
+    },
+    repeat: 0b1111111,
+    earnsBreakTime: 0,
+  },
+  {
+    name: "Brilliant.org",
+    targetTime: {
+      hours: 0,
+      minutes: 30,
+      seconds: 0,
+    },
+    repeat: 0b1111111,
+    earnsBreakTime: 1,
+  },
+  {
+    name: "Work Out",
+    targetTime: {
+      hours: 1,
+      minutes: 0,
+      seconds: 0,
+    },
+    repeat: 0b0101010,
+    earnsBreakTime: 1,
+  },
+];
 
 function App() {
-  const [count, setCount] = useState(0)
-
-  return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+  return <div className="w-full h-full bg-black text-neutral-50">Todo</div>;
 }
 
-export default App
+export default App;
